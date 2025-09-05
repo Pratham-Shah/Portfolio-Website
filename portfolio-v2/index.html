@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratham Shah - Python Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="code-editor">
+        <!-- Editor Header -->
+        <div class="editor-header">
+            <div class="window-controls">
+                <div class="control close"></div>
+                <div class="control minimize"></div>
+                <div class="control maximize"></div>
+            </div>
+            <div class="editor-title">Pratham Shah - Portfolio.py</div>
+            <div class="editor-actions">
+                <button class="action-btn" id="run-btn">
+                    <i class="fas fa-play"></i>
+                    Run
+                </button>
+                <button class="action-btn" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                    Theme
+                </button>
+            </div>
+        </div>
+
+        <!-- Main Editor Area -->
+        <div class="editor-main">
+            <!-- Sidebar Directory -->
+            <div class="sidebar">
+                <div class="sidebar-header">
+                    <i class="fas fa-folder-open"></i>
+                    <span>EXPLORER</span>
+                </div>
+                <div class="file-explorer">
+                    <div class="folder">
+                        <div class="folder-header">
+                            <i class="fas fa-chevron-down"></i>
+                            <i class="fas fa-folder"></i>
+                            <span>portfolio</span>
+                        </div>
+                        <div class="folder-content">
+                            <div class="file-item active" data-file="profile">
+                                <i class="fas fa-file-code"></i>
+                                <span>profile.py</span>
+                            </div>
+                            <div class="file-item" data-file="experience">
+                                <i class="fas fa-file-code"></i>
+                                <span>experience.js</span>
+                            </div>
+                            <div class="file-item" data-file="projects">
+                                <i class="fas fa-file-code"></i>
+                                <span>projects.ts</span>
+                            </div>
+                            <div class="file-item" data-file="skills">
+                                <i class="fas fa-file-code"></i>
+                                <span>skills.json</span>
+                            </div>
+                            <div class="file-item" data-file="contact">
+                                <i class="fas fa-file-code"></i>
+                                <span>contact.yaml</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Line Numbers -->
+            <div class="line-numbers">
+                <div class="line-number">1</div>
+                <div class="line-number">2</div>
+                <div class="line-number">3</div>
+                <div class="line-number">4</div>
+                <div class="line-number">5</div>
+                <div class="line-number">6</div>
+                <div class="line-number">7</div>
+                <div class="line-number">8</div>
+                <div class="line-number">9</div>
+                <div class="line-number">10</div>
+                <div class="line-number">11</div>
+                <div class="line-number">12</div>
+                <div class="line-number">13</div>
+                <div class="line-number">14</div>
+                <div class="line-number">15</div>
+                <div class="line-number">16</div>
+                <div class="line-number">17</div>
+                <div class="line-number">18</div>
+                <div class="line-number">19</div>
+                <div class="line-number">20</div>
+            </div>
+
+            <!-- Code Content -->
+            <div class="code-content">
+                <!-- Profile Tab Content -->
+                <div class="file-content active" id="profile-content">
+                    <div class="code-line"><span class="keyword">class</span> <span class="class-name">Developer</span>:</div>
+                    <div class="code-line indent-1"><span class="keyword">def</span> <span class="function">__init__</span>(<span class="parameter">self</span>):</div>
+                    <div class="code-line indent-2"><span class="parameter">self</span>.<span class="variable">name</span> = <span class="string">'Pratham Shah'</span></div>
+                    <div class="code-line indent-2"><span class="parameter">self</span>.<span class="variable">title</span> = <span class="string">'Software Engineer & AI Researcher'</span></div>
+                    <div class="code-line indent-2"><span class="parameter">self</span>.<span class="variable">location</span> = <span class="string">'New York, NY'</span></div>
+                    <div class="code-line indent-2"><span class="parameter">self</span>.<span class="variable">education</span> = <span class="string">'MS Computer Science @ NYU'</span></div>
+                    <div class="code-line indent-2"><span class="parameter">self</span>.<span class="variable">current_role</span> = <span class="string">'AI Systems Architect @ Chess.com'</span></div>
+                    <div class="code-line indent-2"><span class="parameter">self</span>.<span class="variable">specialties</span> = [</div>
+                    <div class="code-line indent-3"><span class="string">'Machine Learning'</span>,</div>
+                    <div class="code-line indent-3"><span class="string">'Neural Networks'</span>,</div>
+                    <div class="code-line indent-3"><span class="string">'Backend Development'</span>,</div>
+                    <div class="code-line indent-3"><span class="string">'AI/ML Systems'</span></div>
+                    <div class="code-line indent-2">]</div>
+                    <div class="code-line indent-2"><span class="parameter">self</span>.<span class="variable">stats</span> = {</div>
+                    <div class="code-line indent-3"><span class="string">'experience'</span>: <span class="number">4</span>,</div>
+                    <div class="code-line indent-3"><span class="string">'projects'</span>: <span class="number">15</span>,</div>
+                    <div class="code-line indent-3"><span class="string">'languages'</span>: <span class="number">8</span></div>
+                    <div class="code-line indent-2">}</div>
+                    <div class="code-line"></div>
+                    <div class="code-line"><span class="comment"># Ready to build the future of AI</span></div>
+                </div>
+
+                <!-- Experience Tab Content -->
+                <div class="file-content" id="experience-content">
+                    <div class="code-line"><span class="keyword">const</span> <span class="variable">experience</span> = [</div>
+                    <div class="code-line indent-1">{</div>
+                    <div class="code-line indent-2"><span class="string-key">company</span>: <span class="string-value">'Chess.com'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">role</span>: <span class="string-value">'AI Systems Architect'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">duration</span>: <span class="string-value">'Jun 2025 - Present'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">achievements</span>: [</div>
+                    <div class="code-line indent-3"><span class="string-value">'Building AI-powered Slackbot for 215M+ users'</span>,</div>
+                    <div class="code-line indent-3"><span class="string-value">'Implementing advanced RAG pipelines'</span>,</div>
+                    <div class="code-line indent-3"><span class="string-value">'Leveraging LangChain & LangGraph'</span></div>
+                    <div class="code-line indent-2">],</div>
+                    <div class="code-line indent-2"><span class="string-key">tech</span>: [<span class="string-value">'LangChain'</span>, <span class="string-value">'LangGraph'</span>, <span class="string-value">'RAG'</span>, <span class="string-value">'Python'</span>]</div>
+                    <div class="code-line indent-1">},</div>
+                    <div class="code-line indent-1">{</div>
+                    <div class="code-line indent-2"><span class="string-key">company</span>: <span class="string-value">'BGC Group'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">role</span>: <span class="string-value">'Software Engineer'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">duration</span>: <span class="string-value">'Jun 2024 - Aug 2024'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">achievements</span>: [</div>
+                    <div class="code-line indent-3"><span class="string-value">'Developed automated Jira tools'</span>,</div>
+                    <div class="code-line indent-3"><span class="string-value">'Improved team efficiency by 20%'</span>,</div>
+                    <div class="code-line indent-3"><span class="string-value">'Implemented CI/CD pipelines'</span></div>
+                    <div class="code-line indent-2">],</div>
+                    <div class="code-line indent-2"><span class="string-key">tech</span>: [<span class="string-value">'Java'</span>, <span class="string-value">'Jenkins'</span>, <span class="string-value">'Gradle'</span>, <span class="string-value">'GitLab'</span>]</div>
+                    <div class="code-line indent-1">},</div>
+                    <div class="code-line indent-1">{</div>
+                    <div class="code-line indent-2"><span class="string-key">company</span>: <span class="string-value">'AI for Scientific Research'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">role</span>: <span class="string-value">'ML Researcher'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">duration</span>: <span class="string-value">'Feb 2024 - May 2024'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">achievements</span>: [</div>
+                    <div class="code-line indent-3"><span class="string-value">'Leveraged NASA satellite data'</span>,</div>
+                    <div class="code-line indent-3"><span class="string-value">'Created air temperature maps'</span>,</div>
+                    <div class="code-line indent-3"><span class="string-value">'Enhanced weather forecasting'</span></div>
+                    <div class="code-line indent-2">],</div>
+                    <div class="code-line indent-2"><span class="string-key">tech</span>: [<span class="string-value">'ResNet'</span>, <span class="string-value">'DenseNet'</span>, <span class="string-value">'XGBoost'</span>, <span class="string-value">'Python'</span>]</div>
+                    <div class="code-line indent-1">},</div>
+                    <div class="code-line indent-1">{</div>
+                    <div class="code-line indent-2"><span class="string-key">company</span>: <span class="string-value">'New York University'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">role</span>: <span class="string-value">'Teaching Assistant'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">duration</span>: <span class="string-value">'Sep 2023 - May 2025'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">achievements</span>: [</div>
+                    <div class="code-line indent-3"><span class="string-value">'Co-developed Generative AI modules'</span>,</div>
+                    <div class="code-line indent-3"><span class="string-value">'Assisted 70+ students'</span>,</div>
+                    <div class="code-line indent-3"><span class="string-value">'Built LLM pipelines'</span></div>
+                    <div class="code-line indent-2">],</div>
+                    <div class="code-line indent-2"><span class="string-key">tech</span>: [<span class="string-value">'LangChain'</span>, <span class="string-value">'LangGraph'</span>, <span class="string-value">'LLM'</span>, <span class="string-value">'Python'</span>]</div>
+                    <div class="code-line indent-1">}</div>
+                    <div class="code-line">];</div>
+                    <div class="code-line"></div>
+                    <div class="code-line"><span class="comment">// Export for use in portfolio</span></div>
+                    <div class="code-line"><span class="keyword">export</span> <span class="keyword">default</span> experience;</div>
+                </div>
+
+                <!-- Projects Tab Content -->
+                <div class="file-content" id="projects-content">
+                    <div class="code-line"><span class="keyword">interface</span> <span class="class-name">Project</span> {</div>
+                    <div class="code-line indent-1"><span class="string-key">name</span>: <span class="string-value">string</span>;</div>
+                    <div class="code-line indent-1"><span class="string-key">description</span>: <span class="string-value">string</span>;</div>
+                    <div class="code-line indent-1"><span class="string-key">tech</span>: <span class="string-value">string</span>[];</div>
+                    <div class="code-line indent-1"><span class="string-key">github</span>: <span class="string-value">string</span>;</div>
+                    <div class="code-line">}</div>
+                    <div class="code-line"></div>
+                    <div class="code-line"><span class="keyword">const</span> <span class="variable">projects</span>: <span class="class-name">Project</span>[] = [</div>
+                    <div class="code-line indent-1">{</div>
+                    <div class="code-line indent-2"><span class="string-key">name</span>: <span class="string-value">'Medical Radiology Classification'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">description</span>: <span class="string-value">'Advanced medical image analysis using InceptionResNetV2, CNN-RNN, and DAFT CNN on 112,000+ chest X-rays'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">tech</span>: [<span class="string-value">'InceptionResNetV2'</span>, <span class="string-value">'CNN-RNN'</span>, <span class="string-value">'DAFT CNN'</span>, <span class="string-value">'Medical AI'</span>],</div>
+                    <div class="code-line indent-2"><span class="string-key">github</span>: <span class="string-value">'github.com/Pratham-Shah/Impact-of-Non-Visual-Data-on-Multiclass-Medical-Radiology-Image-Classification-Performance'</span></div>
+                    <div class="code-line indent-1">},</div>
+                    <div class="code-line indent-1">{</div>
+                    <div class="code-line indent-2"><span class="string-key">name</span>: <span class="string-value">'VigilEye Surveillance'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">description</span>: <span class="string-value">'Real-time surveillance alert system using Apache Spark, DenseNet121, and Kafka with ROC score of 0.74'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">tech</span>: [<span class="string-value">'Apache Spark'</span>, <span class="string-value">'DenseNet121'</span>, <span class="string-value">'Kafka'</span>],</div>
+                    <div class="code-line indent-2"><span class="string-key">github</span>: <span class="string-value">'github.com/Pratham-Shah/VigilEye'</span></div>
+                    <div class="code-line indent-1">},</div>
+                    <div class="code-line indent-1">{</div>
+                    <div class="code-line indent-2"><span class="string-key">name</span>: <span class="string-value">'Collaborative Code Editor'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">description</span>: <span class="string-value">'Real-time collaborative editor with CRDT synchronization, WebSockets, and AWS containerized execution'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">tech</span>: [<span class="string-value">'CRDT'</span>, <span class="string-value">'WebSockets'</span>, <span class="string-value">'AWS'</span>],</div>
+                    <div class="code-line indent-2"><span class="string-key">github</span>: <span class="string-value">'github.com/sabarishreddy99/CodeCollab'</span></div>
+                    <div class="code-line indent-1">},</div>
+                    <div class="code-line indent-1">{</div>
+                    <div class="code-line indent-2"><span class="string-key">name</span>: <span class="string-value">'BlockTalks Network'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">description</span>: <span class="string-value">'Neighborhood messaging portal built with Django and PostgreSQL, ranked top 5 in class'</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">tech</span>: [<span class="string-value">'Django'</span>, <span class="string-value">'PostgreSQL'</span>, <span class="string-value">'JavaScript'</span>],</div>
+                    <div class="code-line indent-2"><span class="string-key">github</span>: <span class="string-value">'github.com/ManaliTanna/PDS_project2'</span></div>
+                    <div class="code-line indent-1">}</div>
+                    <div class="code-line">];</div>
+                    <div class="code-line"></div>
+                    <div class="code-line"><span class="comment">// Export typed projects</span></div>
+                    <div class="code-line"><span class="keyword">export</span> <span class="keyword">default</span> projects;</div>
+                </div>
+
+                <!-- Skills Tab Content -->
+                <div class="file-content" id="skills-content">
+                    <div class="code-line">{</div>
+                    <div class="code-line indent-1"><span class="string-key">"programming_languages"</span>: [</div>
+                    <div class="code-line indent-2"><span class="string-value">"Python"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"Java"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"C++"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"C"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"JavaScript"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"R"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"MATLAB"</span></div>
+                    <div class="code-line indent-1">],</div>
+                    <div class="code-line indent-1"><span class="string-key">"ai_ml"</span>: [</div>
+                    <div class="code-line indent-2"><span class="string-value">"PyTorch"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"TensorFlow"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"LangChain"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"ResNet"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"XGBoost"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"Hadoop"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"Spark"</span></div>
+                    <div class="code-line indent-1">],</div>
+                    <div class="code-line indent-1"><span class="string-key">"tools"</span>: [</div>
+                    <div class="code-line indent-2"><span class="string-value">"GitHub"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"Jenkins"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"Docker"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"AWS"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"PostgreSQL"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"Jira"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-value">"VS Code"</span></div>
+                    <div class="code-line indent-1">],</div>
+                    <div class="code-line indent-1"><span class="string-key">"metadata"</span>: {</div>
+                    <div class="code-line indent-2"><span class="string-key">"last_updated"</span>: <span class="string-value">"2024"</span>,</div>
+                    <div class="code-line indent-2"><span class="string-key">"status"</span>: <span class="string-value">"continuously_learning"</span></div>
+                    <div class="code-line indent-1">}</div>
+                    <div class="code-line">}</div>
+                </div>
+
+                <!-- Contact Tab Content -->
+                <div class="file-content" id="contact-content">
+                    <div class="code-line"><span class="comment"># Contact Information Configuration</span></div>
+                    <div class="code-line"><span class="string-key">personal_info</span>:</div>
+                    <div class="code-line indent-1"><span class="string-key">name</span>: <span class="string-value">Pratham Shah</span></div>
+                    <div class="code-line indent-1"><span class="string-key">title</span>: <span class="string-value">Software Engineer & AI Researcher</span></div>
+                    <div class="code-line indent-1"><span class="string-key">location</span>: <span class="string-value">New York, NY</span></div>
+                    <div class="code-line"></div>
+                    <div class="code-line"><span class="string-key">contact_methods</span>:</div>
+                    <div class="code-line indent-1"><span class="string-key">email</span>: <span class="string-value">ps4896@nyu.edu</span></div>
+                    <div class="code-line indent-1"><span class="string-key">phone</span>: <span class="string-value">+1 (929) 687-6709</span></div>
+                    <div class="code-line indent-1"><span class="string-key">github</span>: <span class="string-value">github.com/Pratham-Shah</span></div>
+                    <div class="code-line indent-1"><span class="string-key">linkedin</span>: <span class="string-value">linkedin.com/in/pratham-shah-</span></div>
+                    <div class="code-line"></div>
+                    <div class="code-line"><span class="string-key">availability</span>:</div>
+                    <div class="code-line indent-1"><span class="string-key">status</span>: <span class="string-value">open_to_opportunities</span></div>
+                    <div class="code-line indent-1"><span class="string-key">response_time</span>: <span class="string-value">within_24_hours</span></div>
+                    <div class="code-line indent-1"><span class="string-key">preferred_contact</span>: <span class="string-value">email</span></div>
+                    <div class="code-line"></div>
+                    <div class="code-line"><span class="comment"># Ready for collaboration and new opportunities</span></div>
+                </div>
+            </div>
+
+            <!-- Right Panel for UI Content -->
+            <div class="right-panel" id="right-panel">
+                <div class="panel-header">
+                    <h3 id="panel-title">Output</h3>
+                    <button class="panel-close" id="panel-close">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="panel-content" id="panel-content">
+                    <!-- Content will be dynamically populated -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="status-item">
+                <i class="fas fa-circle status-dot"></i>
+                Python
+            </div>
+            <div class="status-item">
+                <i class="fas fa-code-branch"></i>
+                main
+            </div>
+            <div class="status-item">
+                <i class="fas fa-clock"></i>
+                <span id="current-time"></span>
+            </div>
+            <div class="status-item">
+                <i class="fas fa-signal"></i>
+                <span id="connection-status">Online</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
